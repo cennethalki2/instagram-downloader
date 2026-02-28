@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Instagram Downloader</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>Instagram Video Download Website</h1>
+      <p>Paste an Instagram shortcode to retrieve media information powered by RapidAPI.</p>
+    </header>
+
+    <nav class="menu" aria-label="Download options">
+      <button class="menu-item active">Download Video</button>
+      <button class="menu-item">Download Photo</button>
+      <button class="menu-item">Download Reels</button>
+      <button class="menu-item">Download Story</button>
+    </nav>
+
+    <section class="tool-card">
+      <h2>Download Tool (English)</h2>
+      <form id="download-form">
+        <label for="shortcode">Instagram Shortcode</label>
+        <div class="input-row">
+          <input id="shortcode" name="shortcode" type="text" placeholder="e.g. DG36MQeS7AK" required />
+          <button type="submit">Fetch Media Info</button>
+        </div>
+      </form>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <pre id="result" class="result"></pre>
+    </section>
+
+    <section class="languages">
+      <h2>Available Languages</h2>
+      <p>Primary language: English. You can browse all supported languages below.</p>
+      <div id="language-list" class="language-list"></div>
+      <div class="pagination-controls">
+        <button id="prev-page" type="button">Previous</button>
+        <span id="page-indicator"></span>
+        <button id="next-page" type="button">Next</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
